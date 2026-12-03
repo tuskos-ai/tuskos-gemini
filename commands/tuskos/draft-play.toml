@@ -1,0 +1,8 @@
+description = "Draft a TUSKOS Playbook play after asking the user to choose TUSKOS Playmaker (designed drafts) or Gemini ($0 / 0 credits)."
+prompt = """
+Follow the `tuskos-playbook` skill using the TUSKOS MCP tools:
+1. Find the play ({{args}}) using `list_playbook_plays` and call `get_play_detail(playId)` ($0).
+2. Present `draftingOptions` and explicitly ask the user to choose (unless already specified), including the warning that TUSKOS Playmaker is optimized for designed drafts & visuals while Gemini drafting is cheaper at 0 TUSKOS credits ($0) and still validated by TUSKOS grounding & safety rules.
+3. If the user picks TUSKOS Playmaker: preview with `start_playmaker_draft(confirmCreditSpend: false)` and confirm before queuing.
+4. If the user picks Gemini ($0): run `prepare_play_draft_context`, draft strictly from confirmed facts, validate & save via `save_play_draft` (self-repairing if needed), and return the Studio Approve URL.
+"""

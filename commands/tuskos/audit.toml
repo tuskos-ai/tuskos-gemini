@@ -1,0 +1,8 @@
+description = "Inspect a business's TUSKOS AI visibility audit, missed unbranded questions, competitors, and optionally launch a confirmed new audit."
+prompt = """
+Follow the `tuskos-visibility-audit` skill using the TUSKOS MCP tools:
+1. List businesses with `list_businesses` and identify the target business ({{args}}).
+2. Load `get_visibility_report` and `get_visibility_trends` ($0).
+3. Summarize the organic unbranded score, honest per-engine live/error/skipped breakdown, top missed buyer questions, competitors named instead, and top cited domains.
+4. If the user asked to run a new audit, call `launch_audit` with `confirmCreditSpend: false` first and ask for confirmation before spending credits.
+"""

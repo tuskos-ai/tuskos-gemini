@@ -1,0 +1,17 @@
+# Tier-2 Gemini CLI Safety Policy for TUSKOS.AI MCP Tools
+# Enforces explicit user confirmation before any credit-spending TUSKOS MCP tool executes.
+
+[[rule]]
+toolName = "launch_audit"
+decision = "ask_user"
+priority = 100
+
+[[rule]]
+toolName = "generate_answer_first_copy"
+decision = "ask_user"
+priority = 100
+
+[[rule]]
+toolName = "start_playmaker_draft"
+decision = "ask_user"
+priority = 100

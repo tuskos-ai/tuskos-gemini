@@ -1,0 +1,7 @@
+description = "Run TUSKOS's free ($0) Check My Fix live-site verifier on open technical plays."
+prompt = """
+Run TUSKOS's free ($0 / 0 credits) live-site Check My Fix verifier:
+1. Identify the play or business ({{args}}) using `list_playbook_plays(category: "technical")`.
+2. Call `verify_play_fix(playId)` for each live-checkable technical play requested.
+3. Report whether each fix is `live` (and automatically moved to Done), `not_live` (with exact diagnostic message), or `next_scan`.
+"""

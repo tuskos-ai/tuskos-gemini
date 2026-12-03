@@ -1,0 +1,11 @@
+{
+  "name": "tuskos",
+  "version": "1.0.0",
+  "description": "TUSKOS.AI GEO, AIO, AEO & SEO extension for Gemini CLI — connects via OAuth 2.1 Streamable HTTP MCP with grounding rules, user-choice drafting (TUSKOS Playmaker vs. Gemini at $0), and safety policies.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "tuskos": {
+      "httpUrl": "https://tuskos.ai/api/mcp"
+    }
+  }
+}

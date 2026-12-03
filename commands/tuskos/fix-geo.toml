@@ -1,0 +1,8 @@
+description = "Pull confirmed Business Facts and apply grounded llms.txt, JSON-LD, and robots.txt fixes from TUSKOS.AI to this codebase."
+prompt = """
+Follow the `tuskos-fix-site-geo` skill using the TUSKOS MCP tools:
+1. Identify the target business ({{args}}) via `list_businesses`.
+2. Call `get_business_facts_and_assets` and `list_playbook_plays(category: "technical")` ($0).
+3. Inspect the current codebase framework and apply the exact grounded `llms.txt`, `<script type="application/ld+json">`, and `robots.txt` AI-bot rules without inventing any facts.
+4. Tell the user how to deploy and run `/tuskos:verify` afterward to confirm live at $0.
+"""
